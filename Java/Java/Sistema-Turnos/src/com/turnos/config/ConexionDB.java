@@ -10,7 +10,7 @@ public class ConexionDB {
 
     private static final String URL = "jdbc:postgresql://localhost:5432/sistema_turnos";
     private static final String USER = "postgres";
-    private static final String PASSWORD = "DalX123xd.";
+    private static final String PASSWORD = "tu_contraseña.";
 
     private ConexionDB() {
         try {
