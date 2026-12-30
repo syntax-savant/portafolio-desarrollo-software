@@ -16,7 +16,7 @@ public class ConexionDB {
 
     private static final String URL = "jdbc:postgresql://localhost:5432/bd_agenda";
     private static final String USER = "postgres";
-    private static final String PASS = "DalX123xd.";
+    private static final String PASS = "tu_contraseña";
 
     private ConexionDB() {
         try {
